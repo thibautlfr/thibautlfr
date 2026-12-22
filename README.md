@@ -16,6 +16,7 @@ Each one has a case study on the portfolio: the constraints, the decisions and w
 | [Steerkit](https://thibaut-lefrancois.com/work/steerkit/) | Craig Reynolds' steering behaviors as small typed functions for JavaScript and Three.js, with no allocation per frame. [On npm](https://www.npmjs.com/package/steerkit), [demos](https://steerkit.thibaut-lefrancois.com). |
 | [Ocarina](https://thibaut-lefrancois.com/work/ocarina/) | The ocarina of Ocarina of Time in the browser: 21 songs recognized as you play them. [Play it](https://ocarina.thibaut-lefrancois.com). |
 | [Ocean Heartbeat](https://thibaut-lefrancois.com/work/ocean-heartbeat/) | An underwater 3D scene built overnight for the Nuit de l'Info 2024. Prizewinner of the "On veut du gros pixel" challenge. [Explore it](https://ocean-heartbeat.thibaut-lefrancois.com). |
+| [Keep the Badge](https://thibaut-lefrancois.com/work/keep-the-badge/) | The 145 README badges of For the Badge, kept online at the same paths, with a tool that fixes a README and a badge generator. The badges below come from it. [Fix yours](https://badges.thibaut-lefrancois.com). |
 
 ## Playground
 
@@ -34,31 +35,31 @@ Shader and WebGL experiments, small and finished.
 
 **Server**
 
-![Kotlin](https://img.shields.io/badge/Kotlin-101010?style=flat&logoSize=auto&logo=kotlin&logoColor=FFFFFF)
-![Java](https://img.shields.io/badge/Java-101010?style=flat&logoSize=auto&logo=openjdk&logoColor=FFFFFF)
-![Ktor](https://img.shields.io/badge/Ktor-101010?style=flat&logoSize=auto&logo=ktor&logoColor=FFFFFF)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-101010?style=flat&logoSize=auto&logo=springboot&logoColor=FFFFFF)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-101010?style=flat&logoSize=auto&logo=postgresql&logoColor=FFFFFF)
-![Temporal](https://img.shields.io/badge/Temporal-101010?style=flat&logoSize=auto&logo=temporal&logoColor=FFFFFF)
+![Kotlin](https://badges.thibaut-lefrancois.com/api/badges/generate?panels=1&primaryLabel=Kotlin&primaryIcon=kotlin&primaryIconSize=23&primaryBGColor=1c1c1c&primaryTextTransform=none&primaryFontSize=20&primaryLetterSpacing=0.3&borderRadius=5&scale=0.5714)
+![Java](https://badges.thibaut-lefrancois.com/api/badges/generate?panels=1&primaryLabel=Java&primaryIcon=openjdk&primaryIconSize=23&primaryBGColor=1c1c1c&primaryTextTransform=none&primaryFontSize=20&primaryLetterSpacing=0.3&borderRadius=5&scale=0.5714)
+![Ktor](https://badges.thibaut-lefrancois.com/api/badges/generate?panels=1&primaryLabel=Ktor&primaryIcon=ktor&primaryIconSize=23&primaryBGColor=1c1c1c&primaryTextTransform=none&primaryFontSize=20&primaryLetterSpacing=0.3&borderRadius=5&scale=0.5714)
+![Spring Boot](https://badges.thibaut-lefrancois.com/api/badges/generate?panels=1&primaryLabel=Spring+Boot&primaryIcon=springboot&primaryIconSize=23&primaryBGColor=1c1c1c&primaryTextTransform=none&primaryFontSize=20&primaryLetterSpacing=0.3&borderRadius=5&scale=0.5714)
+![PostgreSQL](https://badges.thibaut-lefrancois.com/api/badges/generate?panels=1&primaryLabel=PostgreSQL&primaryIcon=postgresql&primaryIconSize=23&primaryBGColor=1c1c1c&primaryTextTransform=none&primaryFontSize=20&primaryLetterSpacing=0.3&borderRadius=5&scale=0.5714)
+![Temporal](https://badges.thibaut-lefrancois.com/api/badges/generate?panels=1&primaryLabel=Temporal&primaryIcon=temporal&primaryIconSize=23&primaryBGColor=1c1c1c&primaryTextTransform=none&primaryFontSize=20&primaryLetterSpacing=0.3&borderRadius=5&scale=0.5714)
 
 **Browser**
 
-![TypeScript](https://img.shields.io/badge/TypeScript-101010?style=flat&logoSize=auto&logo=typescript&logoColor=FFFFFF)
-![Vue](https://img.shields.io/badge/Vue-101010?style=flat&logoSize=auto&logo=vuedotjs&logoColor=FFFFFF)
-![React](https://img.shields.io/badge/React-101010?style=flat&logoSize=auto&logo=react&logoColor=FFFFFF)
-![Astro](https://img.shields.io/badge/Astro-101010?style=flat&logoSize=auto&logo=astro&logoColor=FFFFFF)
-![Angular](https://img.shields.io/badge/Angular-101010?style=flat&logoSize=auto&logo=angular&logoColor=FFFFFF)
+![TypeScript](https://badges.thibaut-lefrancois.com/api/badges/generate?panels=1&primaryLabel=TypeScript&primaryIcon=typescript&primaryIconSize=23&primaryBGColor=1c1c1c&primaryTextTransform=none&primaryFontSize=20&primaryLetterSpacing=0.3&borderRadius=5&scale=0.5714)
+![Vue](https://badges.thibaut-lefrancois.com/api/badges/generate?panels=1&primaryLabel=Vue&primaryIcon=vuedotjs&primaryIconSize=23&primaryBGColor=1c1c1c&primaryTextTransform=none&primaryFontSize=20&primaryLetterSpacing=0.3&borderRadius=5&scale=0.5714)
+![React](https://badges.thibaut-lefrancois.com/api/badges/generate?panels=1&primaryLabel=React&primaryIcon=react&primaryIconSize=23&primaryBGColor=1c1c1c&primaryTextTransform=none&primaryFontSize=20&primaryLetterSpacing=0.3&borderRadius=5&scale=0.5714)
+![Astro](https://badges.thibaut-lefrancois.com/api/badges/generate?panels=1&primaryLabel=Astro&primaryIcon=astro&primaryIconSize=23&primaryBGColor=1c1c1c&primaryTextTransform=none&primaryFontSize=20&primaryLetterSpacing=0.3&borderRadius=5&scale=0.5714)
+![Angular](https://badges.thibaut-lefrancois.com/api/badges/generate?panels=1&primaryLabel=Angular&primaryIcon=angular&primaryIconSize=23&primaryBGColor=1c1c1c&primaryTextTransform=none&primaryFontSize=20&primaryLetterSpacing=0.3&borderRadius=5&scale=0.5714)
 
 **Graphics**
 
-![Three.js](https://img.shields.io/badge/Three.js-101010?style=flat&logoSize=auto&logo=threedotjs&logoColor=FFFFFF)
-![WebGL](https://img.shields.io/badge/WebGL-101010?style=flat&logoSize=auto&logo=webgl&logoColor=FFFFFF)
-![GLSL](https://img.shields.io/badge/GLSL-101010?style=flat&logoSize=auto&logo=opengl&logoColor=FFFFFF)
+![Three.js](https://badges.thibaut-lefrancois.com/api/badges/generate?panels=1&primaryLabel=Three.js&primaryIcon=threedotjs&primaryIconSize=23&primaryBGColor=1c1c1c&primaryTextTransform=none&primaryFontSize=20&primaryLetterSpacing=0.3&borderRadius=5&scale=0.5714)
+![WebGL](https://badges.thibaut-lefrancois.com/api/badges/generate?panels=1&primaryLabel=WebGL&primaryIcon=webgl&primaryIconSize=30&primaryBGColor=1c1c1c&primaryTextTransform=none&primaryFontSize=20&primaryLetterSpacing=0.3&borderRadius=5&scale=0.5714)
+![GLSL](https://badges.thibaut-lefrancois.com/api/badges/generate?panels=1&primaryLabel=GLSL&primaryIcon=opengl&primaryIconSize=30&primaryBGColor=1c1c1c&primaryTextTransform=none&primaryFontSize=20&primaryLetterSpacing=0.3&borderRadius=5&scale=0.5714)
 
 **Infra**
 
-![Docker](https://img.shields.io/badge/Docker-101010?style=flat&logoSize=auto&logo=docker&logoColor=FFFFFF)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-101010?style=flat&logoSize=auto&logo=kubernetes&logoColor=FFFFFF)
+![Docker](https://badges.thibaut-lefrancois.com/api/badges/generate?panels=1&primaryLabel=Docker&primaryIcon=docker&primaryIconSize=30&primaryBGColor=1c1c1c&primaryTextTransform=none&primaryFontSize=20&primaryLetterSpacing=0.3&borderRadius=5&scale=0.5714)
+![Kubernetes](https://badges.thibaut-lefrancois.com/api/badges/generate?panels=1&primaryLabel=Kubernetes&primaryIcon=kubernetes&primaryIconSize=23&primaryBGColor=1c1c1c&primaryTextTransform=none&primaryFontSize=20&primaryLetterSpacing=0.3&borderRadius=5&scale=0.5714)
 
 ## Elsewhere
 
