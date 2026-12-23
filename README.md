@@ -13,6 +13,7 @@ Each one has a case study on the portfolio: the constraints, the decisions and w
 | Project | What it is |
 | --- | --- |
 | [Youbook](https://thibaut-lefrancois.com/work/youbook/) | The activity marketplace of French tourism destinations, from the import of every provider's catalogue to one cart and one payment. Built for Raccourci Agency. |
+| [Desktop](https://thibaut-lefrancois.com/work/desktop/) | My home office rebuilt in 3D with React Three Fiber, its light baked in Blender. The monitor runs my real portfolio and the crate plays my favourite records. [Step in](https://desktop.thibaut-lefrancois.com), [source](https://github.com/thibautlfr/desktop). |
 | [Steerkit](https://thibaut-lefrancois.com/work/steerkit/) | Craig Reynolds' steering behaviors as small typed functions for JavaScript and Three.js, with no allocation per frame. [On npm](https://www.npmjs.com/package/steerkit), [demos](https://steerkit.thibaut-lefrancois.com). |
 | [Ocarina](https://thibaut-lefrancois.com/work/ocarina/) | The ocarina of Ocarina of Time in the browser: 21 songs recognized as you play them. [Play it](https://ocarina.thibaut-lefrancois.com). |
 | [Ocean Heartbeat](https://thibaut-lefrancois.com/work/ocean-heartbeat/) | An underwater 3D scene built overnight for the Nuit de l'Info 2024. Prizewinner of the "On veut du gros pixel" challenge. [Explore it](https://ocean-heartbeat.thibaut-lefrancois.com). |
